@@ -41,7 +41,7 @@ const config: Config = {
         },
       },
       fontFamily: {
-        display: ["Playfair Display", "serif"],
+        display: ["DM Sans", "sans-serif"],
         body: ["Inter", "sans-serif"],
       },
       keyframes: {
